@@ -1,0 +1,108 @@
+E:\canny\B47548\Task1.py:35: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:44: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:53: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:62: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:71: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:75: UserWarning: Parsing dates in %d-%m-%Y format when dayfirst=False (the default) was specified. Pass `dayfirst=True` or specify a format to silence this warning.
+  df['Order Date'] = pd.to_datetime(df['Order Date'])
+E:\canny\B47548\Task1.py:85: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:95: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:98: FutureWarning: 
+
+`shade` is now deprecated in favor of `fill`; setting `fill=True`.
+This will become an error in seaborn v0.14.0; please update your code.
+
+  sns.kdeplot(df['Profit'], shade=True)
+E:\canny\B47548\Task1.py:102: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:110: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:130: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:148: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+E:\canny\B47548\Task1.py:163: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+   Row ID         Order ID  Order Date  ...    Profit Shipping Cost Order Priority
+0   32298   CA-2012-124891  31-07-2012  ...  762.1845        933.57       Critical
+1   26341    IN-2013-77878  05-02-2013  ... -288.7650        923.63       Critical
+2   25330    IN-2013-71249  17-10-2013  ...  919.9710        915.49         Medium
+3   13524  ES-2013-1579342  28-01-2013  ...  -96.5400        910.16         Medium
+4   47221     SG-2013-4320  05-11-2013  ...  311.5200        903.04       Critical
+
+[5 rows x 24 columns]
+<class 'pandas.DataFrame'>
+RangeIndex: 51290 entries, 0 to 51289
+Data columns (total 24 columns):
+ #   Column          Non-Null Count  Dtype  
+---  ------          --------------  -----  
+ 0   Row ID          51290 non-null  int64  
+ 1   Order ID        51290 non-null  str    
+ 2   Order Date      51290 non-null  str    
+ 3   Ship Date       51290 non-null  str    
+ 4   Ship Mode       51290 non-null  str    
+ 5   Customer ID     51290 non-null  str    
+ 6   Customer Name   51290 non-null  str    
+ 7   Segment         51290 non-null  str    
+ 8   City            51290 non-null  str    
+ 9   State           51290 non-null  str    
+ 10  Country         51290 non-null  str    
+ 11  Postal Code     9994 non-null   float64
+ 12  Market          51290 non-null  str    
+ 13  Region          51290 non-null  str    
+ 14  Product ID      51290 non-null  str    
+ 15  Category        51290 non-null  str    
+ 16  Sub-Category    51290 non-null  str    
+ 17  Product Name    51290 non-null  str    
+ 18  Sales           51290 non-null  float64
+ 19  Quantity        51290 non-null  int64  
+ 20  Discount        51290 non-null  float64
+ 21  Profit          51290 non-null  float64
+ 22  Shipping Cost   51290 non-null  float64
+ 23  Order Priority  51290 non-null  str    
+dtypes: float64(5), int64(2), str(17)
+memory usage: 9.4 MB
+Row ID                0
+Order ID              0
+Order Date            0
+Ship Date             0
+Ship Mode             0
+Customer ID           0
+Customer Name         0
+Segment               0
+City                  0
+State                 0
+Country               0
+Postal Code       41296
+Market                0
+Region                0
+Product ID            0
+Category              0
+Sub-Category          0
+Product Name          0
+Sales                 0
+Quantity              0
+Discount              0
+Profit                0
+Shipping Cost         0
+Order Priority        0
+dtype: int64
+            Row ID   Postal Code  ...        Profit  Shipping Cost
+count  51290.00000   9994.000000  ...  51290.000000   51290.000000
+mean   25645.50000  55190.379428  ...     28.610982      26.375915
+std    14806.29199  32063.693350  ...    174.340972      57.296804
+min        1.00000   1040.000000  ...  -6599.978000       0.000000
+25%    12823.25000  23223.000000  ...      0.000000       2.610000
+50%    25645.50000  56430.500000  ...      9.240000       7.790000
+75%    38467.75000  90008.000000  ...     36.810000      24.450000
+max    51290.00000  99301.000000  ...   8399.976000     933.570000
+
+[8 rows x 7 columns]
+(51290, 24)
